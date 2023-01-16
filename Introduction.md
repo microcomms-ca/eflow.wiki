@@ -16,3 +16,21 @@ The application consists of the following modules:
 3. Admin UI - where the entire system is configured and monitored by the administrator(s)
 4. Tenants Portal - managed by vendors and customer support team to onboard, and manage tenants
 
+# Where's this used?
+eflow is suitable for organizations who would like to efficiently manage employee information, automate business processes, integrate with other operational systems such as CRM, FMS, and other Core Business Apps.
+
+Any organization who currently manages their operations using papers & emails could leverage this platform for a unified digital work experience.
+
+Existing processes can be converted into digital processes, and their corresponding forms can be designed online without any technical knowledge using simplified tools.
+
+Simple processes can be automated using our integrated processes modeler.
+
+Digital services can be initiated, assigned, authorized, provisioned, and tracked via the Workspace module.
+
+The service request lifecycle is elegant and easy to adapt, with the support of Notes & Attachments.
+
+Live tracking helps locating a service request and promptly act upon reassigning, escalating and reminding the assignee to get the tasks completed.
+
+Supports key performance indicators (KPI) to set defined timelines to complete the assigned tasks. This also helps monitor and improve the overall performance of the organization.
+
+
