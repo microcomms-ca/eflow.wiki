@@ -32,7 +32,9 @@ Any organization who currently manages their operations using papers & emails co
 * Libraries
 
 
-**Key benefits**
+# Key benefits
+Using eflow, organizations can benefit from variety of standard tools and options used to submit, assign and track digital processes. Some of the key benefits of using the eflow are listed below.
+
 * Existing manual processes can be converted into digital processes, and their corresponding forms can be designed online without any technical knowledge using simplified tools.
 
 * Simple processes can be automated using our integrated processes modeler.
