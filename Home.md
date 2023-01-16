@@ -7,3 +7,9 @@ eflow is a process automation application designed to orchestrate business proce
 3. Digital Forms Design
 4. Business Process Automation
 
+The application is hosted online and capable of managing multiple tenants. Each tenant can manage their employees, processes, forms, and electronic documents securely without interfering with other tenants in the system.
+
+The application consists of the following modules:
+1. Workspace - where all the employees collaborate with each other
+2. HR Portal - where employee information are managed by authorized human resources staff(s)
+3. Admin UI - where the entire system is configured and monitored by the administrator(s)
