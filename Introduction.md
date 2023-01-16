@@ -1,6 +1,7 @@
-# Welcome to the eflow Wiki!
+# Introduction
 
-## Introduction
+## Welcome to the eflow Wiki!
+
 eflow is a process automation application designed to orchestrate business processes of any industries. The system features the following core functionalities:
 1. Employee Information Management
 2. Documents Management
