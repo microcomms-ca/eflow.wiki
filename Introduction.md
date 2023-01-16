@@ -79,3 +79,11 @@ Some of the common processes used globally:
 Legal Offices
 * Client Records management
 * Dispute Resolution
+
+# System Requirements
+Since eflow is designed to operate fully online, customers do not need to invest in any specialized hardwares/softwares. The application is fully accessible via modern browsers such as Google Chrome, Microsoft Edge, Apple Safari etc.
+
+The sample application can be seamlessly accessible via all modern mobile including iOS, Android, Windows etc.
+
+Since the application is hosted on a shared environment, there's no need for setting up domain/hosting/email servers etc. All of the infrastructure needs are taken care by Microcomms, and the organizations just need to subscribe to start using the application instantly.
+
