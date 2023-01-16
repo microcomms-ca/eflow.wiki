@@ -1,6 +1,6 @@
 # What's eflow?
 
-**eflow shortly known for Enterprise Workflow Management System**
+**"eflow" shortly known for Enterprise Workflow Management System**
 
 eflow is a process automation application designed to orchestrate business processes of any industries. The system features the following core functionalities:
 1. Employee Information Management
