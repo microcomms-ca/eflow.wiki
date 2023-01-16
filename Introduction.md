@@ -64,3 +64,15 @@ Some of the common processes used globally:
 * Petty Cash
 * Procurement
 
+** Information Technology Department
+* Incident Request
+* Change Request
+* Project Proposal/Estimations
+* Resource Allocations
+* Software/Hardware Installations
+* Access Permissions
+
+
+Legal Offices
+* Client Records management
+* Dispute Resolution
