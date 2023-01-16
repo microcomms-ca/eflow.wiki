@@ -21,16 +21,45 @@ eflow is suitable for organizations who would like to efficiently manage employe
 
 Any organization who currently manages their operations using papers & emails could leverage this platform for a unified digital work experience.
 
-Existing processes can be converted into digital processes, and their corresponding forms can be designed online without any technical knowledge using simplified tools.
+**Industries including but not limited to:**
+* Information technology providers
+* Staffing agencies
+* Insurance providers
+* Banks & Financial services
+* Legal offices
+* Manufacturing companies
+* Transportations
+* Libraries
 
-Simple processes can be automated using our integrated processes modeler.
 
-Digital services can be initiated, assigned, authorized, provisioned, and tracked via the Workspace module.
+**Key benefits**
+* Existing manual processes can be converted into digital processes, and their corresponding forms can be designed online without any technical knowledge using simplified tools.
 
-The service request lifecycle is elegant and easy to adapt, with the support of Notes & Attachments.
+* Simple processes can be automated using our integrated processes modeler.
 
-Live tracking helps locating a service request and promptly act upon reassigning, escalating and reminding the assignee to get the tasks completed.
+* Digital services can be initiated, assigned, authorized, provisioned, and tracked via the Workspace module.
 
-Supports key performance indicators (KPI) to set defined timelines to complete the assigned tasks. This also helps monitor and improve the overall performance of the organization.
+* The service request lifecycle is elegant and easy to adapt, with the support of Notes & Attachments.
 
+* Live tracking helps locating a service request and promptly act upon reassigning, escalating and reminding the assignee to get the tasks completed.
+
+* Supports key performance indicators (KPI) to set defined timelines to complete the assigned tasks. This also helps monitor and improve the overall performance of the organization.
+
+
+Some of the common processes used globally:
+**Human Resources Department**
+* Leave request
+* Attendance submission
+* Overtime request
+* Request for letters
+* Update Bank information
+* Appraisal requests
+* Training requests
+* Resignation
+
+**Finance Department**
+* Purchase Request
+* Payment Request
+* Petty Cash
+* Procurement
 
