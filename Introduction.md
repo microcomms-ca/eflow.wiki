@@ -67,7 +67,7 @@ Some of the common processes used globally:
 * Petty Cash
 * Procurement
 
-** Information Technology Department
+** Information Technology Department**
 * Incident Request
 * Change Request
 * Project Proposal/Estimations
@@ -76,9 +76,12 @@ Some of the common processes used globally:
 * Access Permissions
 
 
-Legal Offices
+**Legal Offices**
 * Client Records management
 * Dispute Resolution
+* Hearings correspondence management
+* Documents management
+* Payments Tracking
 
 # System Requirements
 Since eflow is designed to operate fully online, customers do not need to invest in any specialized hardwares/softwares. The application is fully accessible via modern browsers such as Google Chrome, Microsoft Edge, Apple Safari etc.
