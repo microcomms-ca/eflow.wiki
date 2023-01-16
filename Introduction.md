@@ -47,6 +47,7 @@ Any organization who currently manages their operations using papers & emails co
 
 
 Some of the common processes used globally:
+
 **Human Resources Department**
 * Leave request
 * Attendance submission
