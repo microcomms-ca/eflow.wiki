@@ -45,6 +45,7 @@ Any organization who currently manages their operations using papers & emails co
 
 * Supports key performance indicators (KPI) to set defined timelines to complete the assigned tasks. This also helps monitor and improve the overall performance of the organization.
 
+# Common Processes
 
 Some of the common processes used globally:
 
