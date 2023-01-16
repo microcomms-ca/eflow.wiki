@@ -13,3 +13,5 @@ The application consists of the following modules:
 1. Workspace - where all the employees collaborate with each other
 2. HR Portal - where employee information are managed by authorized human resources staff(s)
 3. Admin UI - where the entire system is configured and monitored by the administrator(s)
+4. Tenants Portal - managed by vendors and customer support team to onboard, and manage tenants
+
